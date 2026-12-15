@@ -847,11 +847,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 <a id="author-and-contact"></a>
 ## 🧑‍💻 **24. Author & Contact**
 
-<a href="https://www.firstever.tech">
-  <img width="600" alt="" title="FirstEver.tech"
-       src="https://github.com/FirstEverTech/Universal-Intel-Chipset-Updater/blob/main/assets/FirstEverTech-animation.gif" />
-</a>  
-
 <img width="600" alt="Author Photo" title="Marcin Grygiel aka FirstEver and AI" src="https://github.com/user-attachments/assets/452c8553-5059-47c6-9ff9-d73443bb6c06" />  
 
 ### **Marcin Grygiel** aka FirstEver
