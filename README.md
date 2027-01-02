@@ -23,6 +23,24 @@
 [![Version](https://img.shields.io/badge/Version-2026.09.0019-red?style=flat-square)](https://github.com/FirstEverTech/Universal-Intel-Chipset-Updater/releases)[![Windows](https://img.shields.io/badge/Windows-10%2F11-blue?style=flat-square&color=blueviolet)](https://www.microsoft.com/windows)[![PowerShell](https://img.shields.io/badge/PowerShell-5.0+-blueviolet?style=flat-square)](https://learn.microsoft.com/en-us/powershell/scripting/install/install-powershell-on-windows?view=powershell-7.5)[![DotNET](https://img.shields.io/badge/.NET-4.7.2+-blueviolet?style=flat-square)](https://dotnet.microsoft.com/en-us/download/dotnet-framework)[![Downloads](https://img.shields.io/github/downloads/FirstEverTech/Universal-Intel-Chipset-Updater/total?style=flat-square&color=gold&label=Downloads)](https://github.com/FirstEverTech/Universal-Intel-Chipset-Updater/releases)[![GitHub Stars](https://img.shields.io/github/stars/FirstEverTech/Universal-Intel-Chipset-Updater?style=flat-square&color=gold&label=Stars)](https://github.com/FirstEverTech/Universal-Intel-Chipset-Updater)  
 [![License](https://img.shields.io/badge/License-MIT-0056b3?style=flat-square)](LICENSE)[![PS Gallery Version](https://img.shields.io/powershellgallery/v/universal-intel-chipset-device-updater?style=flat-square&label=PowerShell+Gallery)](https://www.powershellgallery.com/packages/universal-intel-chipset-device-updater)[![AI_Audits](https://img.shields.io/badge/AI_Audits_Score-9.6%2F10-0a8f08?style=flat-square)](https://github.com/FirstEverTech/Universal-Intel-Chipset-Updater/blob/main/AI_AUDITS.md)[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F90-008631?style=flat-square)](https://www.virustotal.com/gui/url/3bb0eb76124abed930e0b00792e4102e9a8884348dc1ba0e47b0437f374462c8?nocache=1)[![Issues](https://img.shields.io/github/issues/FirstEverTech/Universal-Intel-Chipset-Updater?style=flat-square&label=Issues)](https://github.com/FirstEverTech/Universal-Intel-Chipset-Updater/issues)
 
+<!--
+> ⚠️ **IMPORTANT – [ISSUE / COMPATIBILITY WARNING]**
+>
+> **Status:** [Investigating / Fix In Progress / Workaround Available]  
+> **Affected versions:** [VERSION RANGE]  
+> **Affected components:** [COMPONENTS / FEATURES]  
+> **Description:** [Brief description of the issue and its impact on users.]  
+> **Workaround:** [Temporary workaround or known working version.]  
+>
+> ```powershell
+> [WORKAROUND COMMAND]
+> ```
+>
+> **Permanent fix:** [Planned solution and expected release version, if known.]  
+> **Tracking:** [UPSTREAM ISSUE / PR URL]  
+> **Last updated:** [YYYY-MM-DD]  
+-->
+
 <a href="https://github.com/FirstEverTech">
   <img width="600" alt="" title="Universal Intel Chipset Device Updater"
        src="https://github.com/FirstEverTech/FirstEverTech/blob/main/Images/Intel_Chipset.png?raw=true" />
